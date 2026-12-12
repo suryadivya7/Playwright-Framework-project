@@ -1,0 +1,21 @@
+{
+  "name": "plawright-frameworkpractice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "allure-commandline": "^2.46.1",
+    "allure-playwright": "^3.14.0",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10",
+    "xlsx": "^0.18.5"
+  }
+}
