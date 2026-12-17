@@ -48,7 +48,7 @@ test("Forgot password link availability test", async({loginPage})=>
 })
 
 
-test("Login functionality check",async({loginPage,homePage})=>
+test("Login functionality check @sanity",async({loginPage,homePage})=>
 {
    //  let lp= new Loginpage(page);
    // await lp.goToLoginPage();

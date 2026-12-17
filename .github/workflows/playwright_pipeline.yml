@@ -245,7 +245,7 @@ jobs:
       - name: Checkout QA Automation Repository
         uses: actions/checkout@v4
         with:
-          repository: testautomation093/PlaywrightAutomationFWAugust2026Weekends
+          repository: suryadivya7/Playwright-Framework-project
 
       # ---------------------------------------------------------
       # Setup Node.js
@@ -423,8 +423,7 @@ jobs:
       - name: Checkout QA Automation Repository
         uses: actions/checkout@v4
         with:
-          repository: testautomation093/PlaywrightAutomationFWAugust2026Weekends
-
+          repository: suryadivya7/Playwright-Framework-project
       # ---------------------------------------------------------
       # Setup Node.js
       # ---------------------------------------------------------

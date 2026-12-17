@@ -33,7 +33,7 @@ test("logout link visibility",async({homePage})=>
 
 })
 
-test("Homepage headers check",async({homePage})=>
+test("Homepage headers check @sanity",async({homePage})=>
 {
     let headers=await homePage.getHomepageHeaders();
     expect.soft(headers).toHaveLength(3);
